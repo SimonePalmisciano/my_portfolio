@@ -24,8 +24,42 @@ body {
     margin: 0;
     background-color: var(--bg-color);
     color: var(--text-color);
-    font-family: Inter, "Segoe UI", sans-serif;
+    font-family: Manrope, "Segoe UI", sans-serif;
     line-height: 1.65;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(2.75rem, 5.5vw, 3.8rem);
+}
+
+h2 {
+    font-size: clamp(2.35rem, 5vw, 3.2rem);
+}
+
+h3 {
+    font-size: clamp(1.55rem, 3vw, 2rem);
+}
+
+h4 {
+    font-size: clamp(1.45rem, 2.6vw, 1.8rem);
+}
+
+h5 {
+    font-size: clamp(1.3rem, 2.2vw, 1.6rem);
+}
+
+h6 {
+    font-size: clamp(1.15rem, 1.8vw, 1.4rem);
 }
 
 main {
@@ -55,8 +89,8 @@ main section header {
 main section header h2 {
     margin-bottom: 0.65rem;
     color: var(--text-color);
-    font-size: clamp(2rem, 4vw, 2.75rem);
-    font-weight: 750;
+    font-size: clamp(2.35rem, 5vw, 3.2rem);
+    font-weight: 800;
     letter-spacing: -0.035em;
 }
 
@@ -68,7 +102,7 @@ main section p {
 main section header p {
     margin-inline: auto;
     max-width: 42rem;
-    font-size: 1.05rem;
+    font-size: 1.1rem;
 }
 
 #about .container > div,
@@ -91,6 +125,13 @@ main section header p {
 
 #about .container > div .text {
     flex: 1;
+}
+
+#about .text p {
+    color: var(--text-color);
+    font-size: clamp(1.15rem, 1.5vw, 1.35rem);
+    font-weight: 500;
+    line-height: 1.8;
 }
 
 @media (max-width: 575.98px) {
@@ -144,7 +185,7 @@ main section header p {
     background: linear-gradient(145deg, rgba(35, 33, 48, 0.96), rgba(26, 25, 36, 0.96));
     box-shadow: 0 16px 40px rgba(0, 0, 0, 0.16);
     color: var(--muted-color);
-    font-size: 1rem;
+    font-size: 1.1rem;
     font-weight: 700;
     transition: transform 180ms ease, border-color 180ms ease;
 }
@@ -178,6 +219,13 @@ main section header p {
     text-align: center;
 }
 
+#skills .container > h3 {
+    color: var(--accent-color);
+    font-size: clamp(1.6rem, 2.6vw, 1.9rem);
+    font-weight: 800;
+    letter-spacing: 0.06em;
+}
+
 #projects article {
     margin-top: 1.5rem;
     padding: clamp(1.25rem, 4vw, 2rem);
@@ -185,8 +233,8 @@ main section header p {
 
 #projects article h4 {
     color: var(--text-color);
-    font-size: 1.35rem;
-    font-weight: 700;
+    font-size: clamp(1.55rem, 2.7vw, 1.85rem);
+    font-weight: 800;
 }
 
 #projects article .btn {
@@ -228,8 +276,12 @@ main section header p {
 #passions .passion-card h3 {
     margin-bottom: 0.3rem;
     color: var(--text-color);
-    font-size: 1.1rem;
-    font-weight: 700;
+    font-size: clamp(1.35rem, 1.8vw, 1.5rem);
+    font-weight: 800;
+}
+
+#passions .passion-featured h3 {
+    font-size: clamp(1.5rem, 2.2vw, 1.75rem);
 }
 
 #passions .passion-featured p,
@@ -383,7 +435,7 @@ main section header p {
 #header h1 {
     margin-top: 1rem;
     color: var(--text-color);
-    font-size: 1.5rem;
+    font-size: clamp(1.6rem, 2vw, 1.8rem);
     font-weight: 750;
     letter-spacing: -0.03em;
 }
