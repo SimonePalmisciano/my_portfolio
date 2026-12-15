@@ -239,13 +239,21 @@ main section header p {
 
 #imageAvatar {
     display: block;
-    width: 6rem;
-    height: 6rem;
+    width: 8.5rem;
+    height: 8.5rem;
     margin: 0 auto;
+    overflow: hidden;
     border: 2px solid var(--accent-color);
     border-radius: 50%;
     background: radial-gradient(circle at 35% 30%, #564077, #252131 68%);
     box-shadow: 0 0 0 6px var(--accent-soft);
+}
+
+#imageAvatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
 }
 
 #header .navbar {

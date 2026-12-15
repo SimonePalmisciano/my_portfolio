@@ -11,7 +11,7 @@ function Header() {
                 <header className="text-center mb-4">
                     <div>
                         <span id="imageAvatar">
-
+                            <img src="/image_profile.jpg" alt="" />
                         </span>
                         <h1>
                             Simone Palmisciano
