@@ -8,16 +8,19 @@ function About() {
                             Chi sono
                         </h2>
                         <p>
-                            Sono un giovane web developer
+                            Sono un giovane ma "esperto" Sviluppatore full stack
                         </p>
                     </header>
                     <div>
-                        <div className="img">
-                            <img src="" alt="" />
+                        <div className="img rounded-5">
+                            <img src="/image_profile.jpg" alt="" />
                         </div>
                         <div className="text">
                             <p>
-
+                                Ho 26 anni e sono un Giovane sviluppatore ma esperto nel campo del lavoro.
+                                Appassionato di tecnologia, web e nerdaggini varie riporto 
+                                tutta la passione nel mio lavoro e nel mio studio puntando 
+                                sempre a "dare il meglio" e a consegnarlo nei tempi pattuiti!
                             </p>
                         </div>
                     </div>
