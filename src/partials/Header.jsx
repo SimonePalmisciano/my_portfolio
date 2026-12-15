@@ -11,7 +11,7 @@ function Header() {
                 <header className="text-center mb-4">
                     <div>
                         <span id="imageAvatar">
-                            <img src="/image_profile.jpg" alt="" />
+                            <img src="/image_profile.jpg" alt="immagine profilo tecnologica" />
                         </span>
                         <h1>
                             Simone Palmisciano
@@ -90,6 +90,19 @@ function Header() {
                             ></button>
                         </div>
                         <div className="offcanvas-body">
+                            <header className="text-center mb-4">
+                                <div>
+                                    <span id="imageAvatar">
+                                        <img src="/image_profile.jpg" alt="immagine profilo tecnologica" />
+                                    </span>
+                                    <h1>
+                                        Simone Palmisciano
+                                    </h1>
+                                    <p>
+                                        Web Developer
+                                    </p>
+                                </div>
+                            </header>
                             <ul className="navbar-nav">
                                 <li className="nav-item">
                                     <Link className="nav-link" to="/#about" data-bs-dismiss="offcanvas">

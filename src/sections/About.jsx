@@ -13,7 +13,7 @@ function About() {
                     </header>
                     <div>
                         <div className="img rounded-5">
-                            <img src="/image_profile.jpg" alt="" />
+                            <img src="/image_profile.jpg" alt="immagine profilo tecnologica" />
                         </div>
                         <div className="text">
                             <p>
