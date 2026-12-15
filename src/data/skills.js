@@ -7,4 +7,5 @@ export const skills = [
     { name: 'Node.js', file: 'nodejs.svg' },
     { name: 'PHP', file: 'php.svg' },
     { name: 'MySQL', file: 'mysql.svg' },
+    { name: 'C#', file: 'csharp.svg' },
 ]

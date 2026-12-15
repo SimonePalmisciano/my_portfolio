@@ -21,12 +21,16 @@ function Skills() {
                     <h3 className="text-center">
                         FRONT END
                     </h3>
+                    <p className="text-center mt-2">
+                        HTML, CSS, JavaScript e React: trasformo le idee in interfacce belle da vedere
+                        e, soprattutto, facili da usare.
+                    </p>
                     <div className="row">
                         <div className="skills-grid">
 
                             {frontSkills.map((skill) => (
                                 <div className="skill" key={skill.name}>
-                                    <img src={`skills/${skill.file}`} alt={`Logo ${skill.name}`}
+                                    <img src={`/skills/${skill.file}`} alt={`Logo ${skill.name}`}
                                         className={skill.inverted ? 'inverted-logo' : undefined} />
                                     <span>{skill.name}</span>
                                 </div>
@@ -36,6 +40,10 @@ function Skills() {
                     <h3 className="text-center mt-5">
                         BACK END
                     </h3>
+                    <p className="text-center mt-2">
+                        Express, Node.js, PHP, C# e MySQL lavorano nel backstage: server, API e dati
+                        fanno funzionare tutto quello che accade dietro i pulsanti.
+                    </p>
                     <div className="row">
                         <div className="skills-grid">
 
