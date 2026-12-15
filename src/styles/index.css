@@ -214,15 +214,120 @@ main section header p {
     padding: 1.5rem;
 }
 
-#passions .box .row > div {
+#passions .passion-featured {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
     padding: 1.25rem;
-    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 1rem;
+    background: linear-gradient(145deg, rgba(35, 33, 48, 0.96), rgba(26, 25, 36, 0.96));
 }
 
-#passions small {
-    display: block;
-    margin-top: 0.4rem;
+#passions .passion-featured h3,
+#passions .passion-card h3 {
+    margin-bottom: 0.3rem;
+    color: var(--text-color);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+#passions .passion-featured p,
+#passions .passion-card p {
+    margin-bottom: 0;
     color: var(--muted-color);
+}
+
+#passions .passion-icon {
+    display: grid;
+    width: 3.5rem;
+    height: 3.5rem;
+    flex: 0 0 3.5rem;
+    place-items: center;
+    border: 1px solid var(--border-color);
+    border-radius: 1rem;
+    background: var(--accent-soft);
+    color: var(--accent-color);
+}
+
+#passions .passion-icon-featured {
+    width: 4.5rem;
+    height: 4.5rem;
+    flex-basis: 4.5rem;
+    border-radius: 1.25rem;
+}
+
+#passions .passion-icon > i {
+    font-size: 1.65rem;
+    line-height: 1;
+}
+
+#passions .passion-icon-featured > i {
+    font-size: 2rem;
+}
+
+#passions .passion-icon img,
+#passions .passion-icon svg {
+    width: 2rem;
+    height: 2rem;
+    object-fit: contain;
+}
+
+#passions .passion-icon-featured img,
+#passions .passion-icon-featured svg {
+    width: 2.5rem;
+    height: 2.5rem;
+}
+
+#passions .passion-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.9rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#passions .passion-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    min-width: 0;
+    padding: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 1rem;
+    background: linear-gradient(145deg, rgba(35, 33, 48, 0.96), rgba(26, 25, 36, 0.96));
+    transition: transform 180ms ease, border-color 180ms ease;
+}
+
+#passions .passion-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent-color);
+}
+
+#passions .passion-list-intro {
+    margin: 1.25rem 0;
+    color: var(--text-color);
+    font-weight: 650;
+}
+
+#passions .passion-icon-credit {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--muted-color);
+    font-size: 0.75rem;
+    text-decoration: underline;
+    text-underline-offset: 0.15rem;
+}
+
+@media (max-width: 575.98px) {
+    #passions .passion-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #passions .passion-featured {
+        align-items: flex-start;
+    }
 }
 
 #contact {
