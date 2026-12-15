@@ -336,6 +336,29 @@ main section header p {
     text-align: center;
 }
 
+#contact .contact-email {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    padding: 0.75rem 1.15rem;
+    background: var(--accent-soft);
+    color: var(--text-color);
+    text-decoration: none;
+    transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+#contact .contact-email:hover,
+#contact .contact-email:focus-visible {
+    border-color: var(--accent-color);
+    background: rgba(155, 107, 255, 0.22);
+}
+
+#contact .contact-email i {
+    color: var(--accent-color);
+}
+
 #header a {
     color: var(--muted-color);
     text-decoration: none;
