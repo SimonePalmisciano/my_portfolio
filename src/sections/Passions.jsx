@@ -98,7 +98,7 @@ function Passions() {
                             <i className="bi bi-person-hearts" />
                         </span>
                         <div>
-                            <h3>La mia passione più grande? La famiglia.</h3>
+                            <p className="fw-bold fs-3 text-white">La mia passione più grande? La famiglia.</p>
                             <p>
                                 Il mio posto preferito, in qualunque momento. Il resto delle
                                 passioni è bellissimo, ma loro vengono prima di tutto.
@@ -114,7 +114,7 @@ function Passions() {
                                     {passion.icon}
                                 </span>
                                 <div>
-                                    <h3>{passion.name}</h3>
+                                    <p className="fw-bold fs-4 text-white">{passion.name}</p>
                                     <p>{passion.description}</p>
                                 </div>
                             </li>

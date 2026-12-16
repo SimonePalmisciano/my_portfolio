@@ -10,6 +10,26 @@ function Contact() {
                     <i className="bi bi-envelope-fill" aria-hidden="true" />
                     simonepalmisciano11@gmail.com
                 </a>
+                <div className="contact-socials" aria-label="Profili social">
+                    <a
+                        className="contact-social-link"
+                        href="https://github.com/SimonePalmisciano"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <i className="bi bi-github" aria-hidden="true" />
+                        GitHub
+                    </a>
+                    <a
+                        className="contact-social-link"
+                        href="https://www.linkedin.com/in/simone-palmisciano-a46336285"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <i className="bi bi-linkedin" aria-hidden="true" />
+                        LinkedIn
+                    </a>
+                </div>
             </div>
         </section>
     )
