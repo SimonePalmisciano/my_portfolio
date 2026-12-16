@@ -101,7 +101,7 @@ main section p {
 
 main section header p {
     margin-inline: auto;
-    max-width: 42rem;
+    /* max-width: 42rem; */
     font-size: 1.1rem;
 }
 
@@ -530,6 +530,151 @@ main section header p {
     background-color: #171620 !important;
 }
 
+#project-detail .container {
+    max-width: 960px;
+}
+
+.project-detail-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+    color: var(--muted-color);
+    text-decoration: none;
+    transition: color 160ms ease;
+}
+
+.project-detail-back:hover,
+.project-detail-back:focus-visible {
+    color: var(--accent-color);
+}
+
+.project-detail-not-found {
+    padding-block: 2rem;
+    text-align: center;
+}
+
+.project-detail-heading {
+    padding-bottom: 1.5rem;
+    text-align: left;
+}
+
+.project-detail-heading h1 {
+    color: var(--text-color);
+    text-transform: uppercase;
+}
+
+.project-detail-short-description {
+    margin-bottom: 0.75rem;
+    color: var(--accent-color);
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    font-weight: 700;
+}
+
+.project-carousel {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    border-radius: 1rem;
+    background: #171620;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.16);
+}
+
+.project-carousel-image {
+    display: grid;
+    min-height: 220px;
+    aspect-ratio: 16 / 9;
+    place-items: center;
+}
+
+.project-carousel-image img {
+    width: 100%;
+    height: 100%;
+    max-height: 620px;
+    object-fit: contain;
+}
+
+.project-carousel-control {
+    position: absolute;
+    top: 50%;
+    display: grid;
+    width: 2.75rem;
+    height: 2.75rem;
+    place-items: center;
+    transform: translateY(-50%);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    background: rgba(25, 24, 33, 0.82);
+    color: var(--text-color);
+    transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.project-carousel-control:hover,
+.project-carousel-control:focus-visible {
+    border-color: var(--accent-color);
+    background: var(--accent-color);
+    color: #17131f;
+}
+
+.project-carousel-previous {
+    left: 1rem;
+}
+
+.project-carousel-next {
+    right: 1rem;
+}
+
+.project-carousel-indicators {
+    position: absolute;
+    bottom: 1rem;
+    left: 50%;
+    display: flex;
+    gap: 0.5rem;
+    transform: translateX(-50%);
+}
+
+.project-carousel-indicators button {
+    width: 0.65rem;
+    height: 0.65rem;
+    border: 1px solid var(--text-color);
+    border-radius: 50%;
+    background: rgba(25, 24, 33, 0.8);
+}
+
+.project-carousel-indicators button.active {
+    border-color: var(--accent-color);
+    background: var(--accent-color);
+}
+
+.project-carousel-count {
+    position: absolute;
+    right: 1rem;
+    bottom: 0.65rem;
+    margin: 0;
+    padding: 0.2rem 0.5rem;
+    border-radius: 999px;
+    background: rgba(25, 24, 33, 0.8);
+    color: var(--text-color);
+    font-size: 0.8rem;
+}
+
+.project-detail-description {
+    padding-top: 1.75rem;
+}
+
+.project-detail-description h2 {
+    margin-bottom: 1rem;
+    color: var(--text-color);
+    font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.project-detail-description p {
+    margin-bottom: 0;
+    color: var(--muted-color);
+    font-size: 1.05rem;
+    line-height: 1.85;
+}
+
 @media (max-width: 991.98px) {
     main {
         padding-top: 5rem !important;
@@ -537,5 +682,24 @@ main section header p {
 
     main > section {
         padding-block: 3rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .project-carousel-image {
+        min-height: 180px;
+    }
+
+    .project-carousel-control {
+        width: 2.25rem;
+        height: 2.25rem;
+    }
+
+    .project-carousel-previous {
+        left: 0.5rem;
+    }
+
+    .project-carousel-next {
+        right: 0.5rem;
     }
 }

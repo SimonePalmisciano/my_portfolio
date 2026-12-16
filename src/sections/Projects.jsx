@@ -35,8 +35,8 @@ function Projects() {
                                             </p>
                                         </div>
                                         <div className="col-6">
-                                            <img src={project.imgHome} alt={project.name} />
-                                            <Link className="btn" to="/project/prometheuslabs">
+                                            <img src={project.imgHome} alt={project.nome} />
+                                            <Link className="btn" to={`/project/${encodeURIComponent(project.id)}`}>
                                                 Scopri di più
                                             </Link>
                                         </div>
