@@ -22,10 +22,10 @@ function Projects() {
                         {projects.map((project) => {
                             return (
                                 <article key={project.id}>
-                                    <h4 className="text-uppercase">
+                                    <h4 className="fs-2 text-uppercase">
                                         {project.nome}
                                     </h4>
-                                    <p>
+                                    <p className="fs-5 fw-bold text-white">
                                         {project.short_description}
                                     </p>
                                     <div>
